@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  height: 100vh;
+  color: #1a0a00;
+  overflow-x: hidden; 
+}
+body::after {
+  content: '';
+  position: fixed;
+  top: 85px; 
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("mess image  (1).jpg"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(1px); 
+  z-index: -1; 
+}
+body::before {
+  content: '';
+  position: fixed;
+  top: 85px; 
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 230, 210, 0.5); 
+  pointer-events: none;
+  z-index: 0;
+}
+
+body > * {
+  position: relative;
+  z-index: 2; 
+}
+
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 2px solid #f0c9b0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #c95c2e;
+  padding: 14px 0 6px;
+}
+
+.nav-tabs {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 15px;
+  padding-bottom: 10px;
+}
+
+.nav-tab a {
+  color: #7a5a48;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.login-wrap { display: flex; justify-content: center; align-items: center; min-height: 80vh; }
+.login-card, .card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  padding: 30px;
+  max-width: 400px;
+  margin: 20px auto;
+  border: 2px solid #f0c9b0;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #f0c9b0;
+}
+
+.btn {
+  background: #c95c2e;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.item {
+  background: #fff3ed;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  border-left: 4px solid #c95c2e;
+}

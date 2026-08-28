@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar"><div class="brand">User Profile</div>
+<ul class="nav-tabs"><li><a href="index.html">Home</a></li></ul></nav>
+
+<div class="card" style="text-align:center;">
+    <div style="background:#c95c2e; color:white; width:60px; height:60px; border-radius:50%; margin:0 auto; line-height:60px; font-size:24px;" id="avatar">U</div>
+    <h2 id="pName" style="margin-top:10px;">User</h2>
+    <p>Role: Student</p>
+    <button class="btn" style="margin-top:20px;" onclick="location.href='login.html'">Logout</button>
+</div>
+
+<script>
+    let u = localStorage.getItem("username") || "User";
+    document.getElementById("pName").innerText = u;
+    document.getElementById("avatar").innerText = u.toUpperCase();
+</script>
+</body>
+</html>

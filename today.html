@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Today's Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="brand">Today's Menu</div>
+  <ul class="nav-tabs">
+    <li class="nav-tab"><a href="index.html">Home</a></li>
+    <li class="nav-tab"><a href="feedback.html">Feedback</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <div class="card">
+    <h3>Select Day</h3>
+    <select id="day" onchange="showMenu()">
+      <option value="Monday">Monday</option>
+      <option value="Tuesday">Tuesday</option>
+      <option value="Wednesday">Wednesday</option>
+      <option value="Thursday">Thursday</option>
+      <option value="Friday">Friday</option>
+      <option value="Saturday">Saturday</option>
+      <option value="Sunday">Sunday</option>
+    </select>
+    
+    <div id="result" class="item"></div>
+
+    <h4>Filter by Allergy</h4>
+    <select id="allergy">
+      <option value="none">None</option>
+      <option value="gluten">Gluten</option>
+      <option value="dairy">Dairy</option>
+    </select>
+    <button class="btn btn-primary" onclick="filterMenu()">Apply Filter</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

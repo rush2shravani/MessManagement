@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weekly Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar"><div class="brand">Full Week</div>
+<ul class="nav-tabs"><li><a href="index.html">Home</a></li></ul></nav>
+
+<div class="card" id="weekList">
+    <h3>Seven Day Plan</h3>
+</div>
+
+<script src="script.js"></script>
+<script>
+    let container = document.getElementById("weekList");
+    for(let i=0; i<days.length; i++) {
+        container.innerHTML += `<div class="item"><b>${days[i]}:</b> ${menu[i].join(", ")}</div>`;
+    }
+</script>
+</body>
+</html>
